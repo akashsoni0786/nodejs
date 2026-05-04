@@ -1,0 +1,14 @@
+<%- include('partials/header') %>
+
+    <h1><%= title %></h1>
+    <ul>
+        <% blogs.forEach(blog => { %>
+            <li>
+                <a href="/blogs/<%= blog.id %>">
+                    <%= blog.title %>
+                </a>
+                <p>By <%= blog.author %></p>
+            </li>
+        <% }); %>
+    </ul>
+<%- include('partials/footer') %>
